@@ -1,0 +1,30 @@
+# Per-machine config — contains absolute paths to your vault(s) which differ
+# between machines. Each machine's setup wizard creates this locally.
+config.json
+
+# Backup files from skill upgrades
+config.json.bak
+*.bak
+*.bak.json
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor artifacts
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.~lock.*
+
+# Python / Node / etc. artifacts (in case you add tooling)
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+
+# Logs
+*.log

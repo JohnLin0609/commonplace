@@ -1,0 +1,24 @@
+# Obsidian workspace files (device-bound, should not sync)
+.obsidian/workspace
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/graph.json
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Obsidian trash
+.trash/
+
+# Temp files
+*.tmp
+*.swp
+*~
+.~lock.*
+
+# Large attachments (uncomment if needed, or use Git LFS)
+# attachments/**/*.mp4
+# attachments/**/*.pdf
